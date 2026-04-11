@@ -6,7 +6,7 @@ the required range of a software camera (distance + light level).
 ## How to run
 
 ```bash
-node camera_coverage.js
+node camera_coverage.js 
 ```
 
 ## Output
