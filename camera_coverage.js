@@ -184,4 +184,4 @@ test(
   false
 );
 
-console.log(`\n${passed} passed, ${failed} failed out of ${passed + failed} tests`);
+console.log(`\n${passed} passed, ${failed} failed out of ${passed + failed} test`);
